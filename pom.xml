@@ -64,7 +64,7 @@
         <javers.version>7.11.10</javers.version>
         <testcontainers.version>1.21.4</testcontainers.version>
         <mockito.version>5.24.0</mockito.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
     </properties>
 
     <dependencyManagement>
